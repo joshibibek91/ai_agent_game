@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "PowerShell(Rename-Item -Path \"d:\\\\IT Works\\\\Agentic_AI_Class\\\\game\\\\AntigravityPhysicsSandbox.tsx\" -NewName \"space.tsx\")"
+    ]
+  }
+}
